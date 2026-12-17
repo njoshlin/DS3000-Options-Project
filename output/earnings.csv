@@ -1,0 +1,301 @@
+ticker,reportedDate,reportTime,reportedEPS,estimatedEPS,surprisePercentage,subsector
+QCOM,2026-11-04,post-market,2.56,1.46,75.3425,Semiconductors
+APP,2026-11-04,post-market,2.45,3.94,-37.8173,Software
+SHOP,2026-11-03,pre-market,0.42,0.33,27.2727,Internet
+ANET,2026-11-03,post-market,1.11,0.99,12.1212,Hardware & Networking
+AMD,2026-11-03,post-market,1.84,1.68,9.5238,Semiconductors
+PLTR,2026-11-02,post-market,0.32,0.32,0.0,Software
+AAPL,2026-11-02,post-market,2.05,1.98,3.5354,Hardware & Networking
+INTC,2026-10-29,post-market,0.52,0.28,85.7143,Semiconductors
+GOOGL,2026-10-28,post-market,2.12,2.94,-27.8912,Internet
+MSFT,2026-10-28,post-market,4.89,4.71,3.8217,Software
+KLAC,2026-10-28,post-market,1.22,1.18,3.3898,Semiconductors
+TXN,2026-10-21,post-market,2.62,2.4,9.1667,Semiconductors
+META,2026-10-21,post-market,7.4,6.52,13.4969,Internet
+LRCX,2026-10-21,post-market,2.2,2.17,1.3825,Semiconductors
+IBM,2026-10-21,post-market,2.95,2.88,2.4306,Software
+NFLX,2026-10-20,post-market,0.87,0.82,6.0976,Internet
+TSM,2026-10-15,pre-market,4.6,4.45,3.3708,Semiconductors
+ASML,2026-10-14,pre-market,14.89,12.47,19.4066,Semiconductors
+MU,2026-09-30,post-market,33.19,31.41,5.667,Semiconductors
+ORCL,2026-09-10,post-market,1.63,1.39,17.2662,Software
+AVGO,2026-09-02,post-market,3.03,2.83,7.0671,Semiconductors
+CRM,2026-08-26,post-market,4.95,2.35,110.6383,Software
+NVDA,2026-08-26,post-market,2.22,2.09,6.2201,Semiconductors
+AMAT,2026-08-13,post-market,3.5,3.38,3.5503,Semiconductors
+CSCO,2026-08-12,post-market,1.08,0.99,9.0909,Hardware & Networking
+SHOP,2026-08-05,pre-market,0.32,0.28,14.2857,Internet
+AMD,2026-08-04,post-market,1.66,1.35,22.963,Semiconductors
+APP,2026-08-04,post-market,3.76,3.72,1.0753,Software
+ANET,2026-08-04,post-market,1.02,0.8,27.5,Hardware & Networking
+PLTR,2026-08-03,post-market,0.41,0.28,46.4286,Software
+AAPL,2026-07-30,post-market,2.02,1.88,7.4468,Hardware & Networking
+LRCX,2026-07-29,post-market,1.82,1.69,7.6923,Semiconductors
+QCOM,2026-07-29,post-market,1.53,1.54,-0.6494,Semiconductors
+MSFT,2026-07-29,post-market,4.74,4.21,12.5891,Software
+META,2026-07-29,post-market,6.18,7.1,-12.9577,Internet
+KLAC,2026-07-28,post-market,1.05,1.0,5.0,Semiconductors
+INTC,2026-07-23,post-market,0.3,0.1,200.0,Semiconductors
+TXN,2026-07-22,post-market,2.14,1.91,12.0419,Semiconductors
+GOOGL,2026-07-22,post-market,9.11,2.88,216.3194,Internet
+IBM,2026-07-22,post-market,2.93,2.93,0.0,Software
+TSM,2026-07-16,pre-market,4.31,3.87,11.3695,Semiconductors
+NFLX,2026-07-16,post-market,0.8,0.79,1.2658,Internet
+ASML,2026-07-15,pre-market,8.81,7.98,10.401,Semiconductors
+MU,2026-06-24,post-market,25.11,20.98,19.6854,Semiconductors
+ORCL,2026-06-10,post-market,1.79,1.58,13.2911,Software
+AVGO,2026-06-03,post-market,2.44,2.4,1.6667,Semiconductors
+CRM,2026-05-27,post-market,3.88,3.13,23.9617,Software
+NVDA,2026-05-20,post-market,1.87,1.77,5.6497,Semiconductors
+AMAT,2026-05-14,post-market,2.86,2.69,6.3197,Semiconductors
+CSCO,2026-05-13,post-market,1.06,1.04,1.9231,Hardware & Networking
+APP,2026-05-06,post-market,3.76,3.64,3.2967,Software
+AMD,2026-05-05,post-market,1.37,1.29,6.2016,Semiconductors
+SHOP,2026-05-05,pre-market,0.36,0.33,9.0909,Internet
+ANET,2026-05-05,post-market,0.87,0.81,7.4074,Hardware & Networking
+PLTR,2026-05-04,post-market,0.33,0.28,17.8571,Software
+AAPL,2026-04-30,post-market,2.01,1.94,3.6082,Hardware & Networking
+META,2026-04-29,post-market,7.31,6.82,7.1848,Internet
+QCOM,2026-04-29,post-market,2.65,2.5584,3.5804,Semiconductors
+KLAC,2026-04-29,post-market,0.94,0.92,2.1739,Semiconductors
+GOOGL,2026-04-29,post-market,5.11,2.53,101.9763,Internet
+MSFT,2026-04-29,post-market,4.27,4.09,4.401,Software
+INTC,2026-04-23,post-market,0.29,0.01,2800.0,Semiconductors
+LRCX,2026-04-22,post-market,1.47,1.36,8.0882,Semiconductors
+TXN,2026-04-22,post-market,1.68,1.37,22.6277,Semiconductors
+IBM,2026-04-22,post-market,1.91,1.81,5.5249,Software
+NFLX,2026-04-16,post-market,1.23,1.32,-6.8182,Internet
+ASML,2026-04-15,post-market,7.15,6.62,8.006,Semiconductors
+TSM,2026-04-15,post-market,3.49,3.22,8.3851,Semiconductors
+MU,2026-03-18,post-market,12.2,9.31,31.0419,Semiconductors
+ORCL,2026-03-10,post-market,1.79,1.69,5.9172,Software
+AVGO,2026-03-04,post-market,2.05,2.02,1.4851,Semiconductors
+CRM,2026-02-25,post-market,3.81,3.05,24.918,Software
+NVDA,2026-02-25,post-market,1.62,1.54,5.1948,Semiconductors
+ANET,2026-02-12,post-market,0.82,0.76,7.8947,Hardware & Networking
+AMAT,2026-02-12,post-market,2.38,2.21,7.6923,Semiconductors
+CSCO,2026-02-11,post-market,1.04,1.02,1.9608,Hardware & Networking
+APP,2026-02-11,post-market,3.48,3.11,11.8971,Software
+SHOP,2026-02-11,pre-market,0.48,0.51,-5.8824,Internet
+QCOM,2026-02-04,post-market,3.5,3.4,2.9412,Semiconductors
+GOOGL,2026-02-04,post-market,2.82,2.63,7.2243,Internet
+AMD,2026-02-03,post-market,1.53,1.32,15.9091,Semiconductors
+PLTR,2026-02-02,post-market,0.25,0.23,8.6957,Software
+AAPL,2026-01-29,post-market,2.84,2.67,6.367,Hardware & Networking
+KLAC,2026-01-29,post-market,0.89,0.88,1.1364,Semiconductors
+MSFT,2026-01-28,post-market,5.16,3.92,31.6327,Software
+IBM,2026-01-28,post-market,4.52,4.29,5.3613,Software
+LRCX,2026-01-28,post-market,1.27,1.17,8.547,Semiconductors
+META,2026-01-28,post-market,8.88,8.22,8.0292,Internet
+ASML,2026-01-28,post-market,7.34,7.55,-2.7815,Semiconductors
+TXN,2026-01-27,post-market,1.27,1.31,-3.0534,Semiconductors
+INTC,2026-01-22,post-market,0.15,0.08,87.5,Semiconductors
+NFLX,2026-01-20,post-market,0.56,0.55,1.8182,Internet
+TSM,2026-01-15,pre-market,3.14,2.98,5.3691,Semiconductors
+MU,2025-12-17,post-market,4.78,3.94,21.3198,Semiconductors
+AMAT,2025-12-12,post-market,2.17,2.09,3.8278,Semiconductors
+AVGO,2025-12-11,post-market,1.95,1.87,4.2781,Semiconductors
+ORCL,2025-12-10,post-market,2.26,1.64,37.8049,Software
+CRM,2025-12-03,post-market,3.25,2.86,13.6364,Software
+NVDA,2025-11-19,post-market,1.3,1.26,3.1746,Semiconductors
+TSM,2025-11-14,post-market,2.92,2.63,11.0266,Semiconductors
+CSCO,2025-11-12,post-market,1.0,0.98,2.0408,Hardware & Networking
+QCOM,2025-11-05,post-market,2.56,2.34,9.4017,Semiconductors
+APP,2025-11-05,post-market,2.45,2.37,3.3755,Software
+AMD,2025-11-04,post-market,1.2,1.17,2.5641,Semiconductors
+SHOP,2025-11-04,pre-market,0.34,0.34,0.0,Internet
+ANET,2025-11-04,post-market,0.75,0.71,5.6338,Hardware & Networking
+PLTR,2025-11-03,post-market,0.21,0.17,23.5294,Software
+AAPL,2025-10-30,post-market,1.85,1.77,4.5198,Hardware & Networking
+KLAC,2025-10-29,post-market,0.88,0.86,2.3256,Semiconductors
+GOOGL,2025-10-29,post-market,2.87,2.32,23.7069,Internet
+MSFT,2025-10-29,post-market,3.72,3.66,1.6393,Software
+META,2025-10-29,post-market,7.25,6.71,8.0477,Internet
+INTC,2025-10-23,post-market,0.23,0.01,2200.0,Semiconductors
+IBM,2025-10-22,post-market,2.65,2.45,8.1633,Software
+LRCX,2025-10-22,post-market,1.26,1.22,3.2787,Semiconductors
+TXN,2025-10-21,post-market,1.57,1.49,5.3691,Semiconductors
+NFLX,2025-10-21,post-market,0.59,0.7,-15.7143,Internet
+ASML,2025-10-15,pre-market,5.49,5.37,2.2346,Semiconductors
+MU,2025-09-23,post-market,3.03,2.86,5.9441,Semiconductors
+ORCL,2025-09-09,post-market,1.47,1.48,-0.6757,Software
+AVGO,2025-09-04,post-market,1.69,1.66,1.8072,Semiconductors
+CRM,2025-09-03,post-market,2.91,2.78,4.6763,Software
+NVDA,2025-08-27,post-market,1.05,1.01,3.9604,Semiconductors
+AMAT,2025-08-14,post-market,2.48,2.36,5.0847,Semiconductors
+TSM,2025-08-14,pre-market,2.47,2.31,6.9264,Semiconductors
+CSCO,2025-08-13,post-market,0.99,0.98,1.0204,Hardware & Networking
+APP,2025-08-06,post-market,2.36,2.32,1.7241,Software
+SHOP,2025-08-06,pre-market,0.35,0.2885,21.3172,Internet
+AMD,2025-08-05,post-market,0.48,0.48,0.0,Semiconductors
+ANET,2025-08-05,post-market,0.73,0.65,12.3077,Hardware & Networking
+PLTR,2025-08-04,post-market,0.16,0.14,14.2857,Software
+KLAC,2025-07-31,post-market,0.94,0.86,9.3023,Semiconductors
+AAPL,2025-07-31,post-market,1.57,1.43,9.7902,Hardware & Networking
+QCOM,2025-07-30,post-market,2.77,2.71,2.214,Semiconductors
+META,2025-07-30,post-market,7.14,5.86,21.843,Internet
+LRCX,2025-07-30,post-market,1.33,1.21,9.9174,Semiconductors
+MSFT,2025-07-30,post-market,3.65,3.38,7.9882,Software
+INTC,2025-07-24,post-market,-0.1,0.01,-1100.0,Semiconductors
+GOOGL,2025-07-23,post-market,2.31,2.19,5.4795,Internet
+IBM,2025-07-23,post-market,2.8,2.65,5.6604,Software
+TXN,2025-07-22,post-market,1.41,1.33,6.015,Semiconductors
+NFLX,2025-07-17,post-market,0.72,0.71,1.4085,Internet
+ASML,2025-07-16,pre-market,5.9,5.25,12.381,Semiconductors
+MU,2025-06-25,post-market,1.91,1.59,20.1258,Semiconductors
+ORCL,2025-06-11,post-market,1.7,1.64,3.6585,Software
+AVGO,2025-06-05,post-market,1.58,1.57,0.6369,Semiconductors
+NVDA,2025-05-28,post-market,0.81,0.75,8.0,Semiconductors
+CRM,2025-05-28,post-market,2.58,2.55,1.1765,Software
+TSM,2025-05-15,pre-market,2.12,2.05,3.4146,Semiconductors
+AMAT,2025-05-15,post-market,2.39,2.31,3.4632,Semiconductors
+CSCO,2025-05-14,post-market,0.96,0.92,4.3478,Hardware & Networking
+SHOP,2025-05-08,pre-market,0.25,0.26,-3.8462,Internet
+APP,2025-05-07,post-market,2.38,1.96,21.4286,Software
+AMD,2025-05-06,post-market,0.96,0.93,3.2258,Semiconductors
+ANET,2025-05-06,post-market,0.65,0.59,10.1695,Hardware & Networking
+PLTR,2025-05-05,post-market,0.13,0.13,0.0,Software
+AAPL,2025-05-01,post-market,1.65,1.62,1.8519,Hardware & Networking
+MSFT,2025-04-30,post-market,3.46,3.22,7.4534,Software
+KLAC,2025-04-30,post-market,0.84,0.81,3.7037,Semiconductors
+QCOM,2025-04-30,post-market,2.85,2.82,1.0638,Semiconductors
+META,2025-04-30,post-market,6.43,5.21,23.4165,Internet
+INTC,2025-04-24,post-market,0.13,0.01,1200.0,Semiconductors
+GOOGL,2025-04-24,post-market,2.81,2.01,39.801,Internet
+TXN,2025-04-23,post-market,1.28,1.1,16.3636,Semiconductors
+LRCX,2025-04-23,post-market,1.04,1.0,4.0,Semiconductors
+IBM,2025-04-23,post-market,1.6,1.43,11.8881,Software
+NFLX,2025-04-17,post-market,0.66,0.57,15.7895,Internet
+ASML,2025-04-16,pre-market,6.0,5.7865,3.6896,Semiconductors
+MU,2025-03-20,post-market,1.56,1.28,21.875,Semiconductors
+ORCL,2025-03-10,post-market,1.47,1.49,-1.3423,Software
+AVGO,2025-03-06,post-market,1.6,1.51,5.9603,Semiconductors
+NVDA,2025-02-26,post-market,0.89,0.85,4.7059,Semiconductors
+CRM,2025-02-26,post-market,2.78,2.61,6.5134,Software
+ANET,2025-02-18,post-market,0.65,0.57,14.0351,Hardware & Networking
+AMAT,2025-02-13,post-market,2.38,2.3,3.4783,Semiconductors
+CSCO,2025-02-12,post-market,0.94,0.91,3.2967,Hardware & Networking
+APP,2025-02-12,post-market,2.07,1.83,13.1148,Software
+SHOP,2025-02-11,pre-market,0.44,0.43,2.3256,Internet
+QCOM,2025-02-05,post-market,3.41,2.99,14.0468,Semiconductors
+AMD,2025-02-04,post-market,1.09,1.09,0.0,Semiconductors
+GOOGL,2025-02-04,post-market,2.15,2.13,0.939,Internet
+PLTR,2025-02-03,post-market,0.14,0.1132,23.6749,Software
+INTC,2025-01-30,post-market,0.13,0.12,8.3333,Semiconductors
+AAPL,2025-01-30,post-market,2.4,2.34,2.5641,Hardware & Networking
+KLAC,2025-01-30,post-market,0.82,0.78,5.1282,Semiconductors
+META,2025-01-29,post-market,8.02,6.68,20.0599,Internet
+ASML,2025-01-29,pre-market,6.84,6.73,1.6345,Semiconductors
+LRCX,2025-01-29,post-market,0.91,0.88,3.4091,Semiconductors
+MSFT,2025-01-29,post-market,3.23,3.12,3.5256,Software
+IBM,2025-01-29,post-market,3.92,3.78,3.7037,Software
+TXN,2025-01-23,post-market,1.3,1.2,8.3333,Semiconductors
+NFLX,2025-01-21,post-market,0.43,0.42,2.381,Internet
+TSM,2025-01-16,pre-market,2.24,2.22,0.9009,Semiconductors
+MU,2024-12-18,post-market,1.79,1.77,1.1299,Semiconductors
+AVGO,2024-12-12,post-market,1.42,1.39,2.1583,Semiconductors
+ORCL,2024-12-09,post-market,1.47,1.48,-0.6757,Software
+CRM,2024-12-03,post-market,2.41,2.45,-1.6327,Software
+NVDA,2024-11-20,post-market,0.81,0.75,8.0,Semiconductors
+TSM,2024-11-14,pre-market,1.94,1.79,8.3799,Semiconductors
+AMAT,2024-11-14,post-market,2.32,2.19,5.9361,Semiconductors
+CSCO,2024-11-13,post-market,0.91,0.87,4.5977,Hardware & Networking
+SHOP,2024-11-12,pre-market,0.64,0.18,255.5556,Internet
+ANET,2024-11-07,post-market,0.6,0.52,15.3846,Hardware & Networking
+APP,2024-11-06,post-market,1.47,1.23,19.5122,Software
+QCOM,2024-11-06,post-market,2.69,2.57,4.6693,Semiconductors
+PLTR,2024-11-04,post-market,0.1,0.09,11.1111,Software
+INTC,2024-10-31,post-market,-0.46,-0.03,-1433.3333,Semiconductors
+AAPL,2024-10-31,post-market,0.97,0.95,2.1053,Hardware & Networking
+KLAC,2024-10-30,post-market,0.73,0.7,4.2857,Semiconductors
+MSFT,2024-10-30,post-market,3.3,3.11,6.1093,Software
+META,2024-10-30,post-market,6.03,5.3,13.7736,Internet
+GOOGL,2024-10-29,post-market,2.12,1.85,14.5946,Internet
+AMD,2024-10-29,post-market,0.92,0.92,0.0,Semiconductors
+LRCX,2024-10-23,post-market,0.86,0.81,6.1728,Semiconductors
+IBM,2024-10-23,post-market,2.3,2.23,3.139,Software
+TXN,2024-10-22,post-market,1.44,1.41,2.1277,Semiconductors
+NFLX,2024-10-17,post-market,0.54,0.51,5.8824,Internet
+ASML,2024-10-15,post-market,5.28,4.86,8.642,Semiconductors
+MU,2024-09-25,post-market,1.18,1.14,3.5088,Semiconductors
+ORCL,2024-09-09,post-market,1.39,1.33,4.5113,Software
+AVGO,2024-09-05,post-market,1.24,1.21,2.4793,Semiconductors
+CRM,2024-08-28,post-market,2.56,2.36,8.4746,Software
+NVDA,2024-08-28,post-market,0.68,0.63,7.9365,Semiconductors
+AMAT,2024-08-15,post-market,2.12,2.03,4.4335,Semiconductors
+TSM,2024-08-14,pre-market,1.48,1.42,4.2254,Semiconductors
+CSCO,2024-08-14,post-market,0.87,0.85,2.3529,Hardware & Networking
+APP,2024-08-07,post-market,1.17,1.26,-7.1429,Software
+SHOP,2024-08-07,pre-market,0.26,0.2,30.0,Internet
+PLTR,2024-08-05,post-market,0.09,0.08,12.5,Software
+INTC,2024-08-01,post-market,0.02,0.1,-80.0,Semiconductors
+AAPL,2024-08-01,post-market,1.4,1.34,4.4776,Hardware & Networking
+META,2024-07-31,post-market,5.16,4.76,8.4034,Internet
+QCOM,2024-07-31,post-market,2.33,2.26,3.0973,Semiconductors
+LRCX,2024-07-31,post-market,0.81,0.76,6.5789,Semiconductors
+MSFT,2024-07-30,post-market,2.95,2.94,0.3401,Software
+AMD,2024-07-30,post-market,0.69,0.68,1.4706,Semiconductors
+ANET,2024-07-29,post-market,0.53,0.48,10.4167,Hardware & Networking
+IBM,2024-07-24,post-market,2.43,2.17,11.9816,Software
+KLAC,2024-07-24,post-market,0.66,0.61,8.1967,Semiconductors
+GOOGL,2024-07-23,post-market,1.89,1.85,2.1622,Internet
+TXN,2024-07-23,post-market,1.17,1.19,-1.6807,Semiconductors
+NFLX,2024-07-18,post-market,0.49,0.48,2.0833,Internet
+ASML,2024-07-17,pre-market,4.01,3.69,8.6721,Semiconductors
+MU,2024-06-26,post-market,0.62,0.53,16.9811,Semiconductors
+AVGO,2024-06-12,post-market,1.096,1.084,1.107,Semiconductors
+ORCL,2024-06-11,post-market,1.63,1.65,-1.2121,Software
+CRM,2024-05-29,post-market,2.44,2.37,2.9536,Software
+NVDA,2024-05-22,post-market,0.612,0.559,9.4812,Semiconductors
+AMAT,2024-05-16,post-market,2.09,1.99,5.0251,Semiconductors
+TSM,2024-05-15,pre-market,1.38,1.32,4.5455,Semiconductors
+CSCO,2024-05-15,post-market,0.88,0.82,7.3171,Hardware & Networking
+APP,2024-05-08,post-market,0.92,1.05,-12.381,Software
+SHOP,2024-05-08,pre-market,0.2,0.17,17.6471,Internet
+PLTR,2024-05-06,post-market,0.08,0.08,0.0,Software
+ANET,2024-05-06,post-market,0.5,0.44,13.6364,Hardware & Networking
+AAPL,2024-05-02,post-market,1.53,1.5,2.0,Hardware & Networking
+QCOM,2024-05-01,post-market,2.44,2.32,5.1724,Semiconductors
+AMD,2024-04-30,post-market,0.62,0.61,1.6393,Semiconductors
+INTC,2024-04-25,post-market,0.18,0.13,38.4615,Semiconductors
+GOOGL,2024-04-25,post-market,1.89,1.51,25.1656,Internet
+KLAC,2024-04-25,post-market,0.53,0.51,3.9216,Semiconductors
+MSFT,2024-04-25,post-market,2.94,2.84,3.5211,Software
+META,2024-04-24,post-market,4.71,4.32,9.0278,Internet
+IBM,2024-04-24,post-market,1.68,1.6,5.0,Software
+LRCX,2024-04-24,post-market,0.78,0.73,6.8493,Semiconductors
+TXN,2024-04-23,post-market,1.2,1.07,12.1495,Semiconductors
+NFLX,2024-04-18,post-market,0.52,0.45,15.5556,Internet
+ASML,2024-04-17,pre-market,3.11,2.82,10.2837,Semiconductors
+MU,2024-03-20,post-market,0.42,-0.25,268.0,Semiconductors
+ORCL,2024-03-11,post-market,1.41,1.38,2.1739,Software
+AVGO,2024-03-07,post-market,1.099,1.029,6.8027,Semiconductors
+CRM,2024-02-28,post-market,2.29,2.27,0.8811,Software
+NVDA,2024-02-21,post-market,0.516,0.461,11.9306,Semiconductors
+AMAT,2024-02-15,post-market,2.13,1.91,11.5183,Semiconductors
+APP,2024-02-14,post-market,0.49,0.35,40.0,Software
+CSCO,2024-02-14,post-market,0.87,0.84,3.5714,Hardware & Networking
+SHOP,2024-02-13,pre-market,0.34,0.3,13.3333,Internet
+ANET,2024-02-12,post-market,0.52,0.43,20.9302,Hardware & Networking
+PLTR,2024-02-05,post-market,0.08,0.08,0.0,Software
+AAPL,2024-02-01,post-market,2.18,2.11,3.3175,Hardware & Networking
+META,2024-02-01,post-market,5.33,4.96,7.4597,Internet
+QCOM,2024-01-31,post-market,2.75,2.37,16.0338,Semiconductors
+GOOGL,2024-01-30,post-market,1.64,1.59,3.1447,Internet
+AMD,2024-01-30,post-market,0.77,0.77,0.0,Semiconductors
+MSFT,2024-01-30,post-market,2.93,2.78,5.3957,Software
+INTC,2024-01-25,post-market,0.54,0.45,20.0,Semiconductors
+ASML,2024-01-24,pre-market,5.21,5.09,2.3576,Semiconductors
+IBM,2024-01-24,post-market,3.87,3.78,2.381,Software
+LRCX,2024-01-24,post-market,0.75,0.71,5.6338,Semiconductors
+KLAC,2024-01-24,post-market,0.62,0.59,5.0847,Semiconductors
+NFLX,2024-01-23,post-market,0.21,0.22,-4.5455,Internet
+TXN,2024-01-23,post-market,1.49,1.47,1.3605,Semiconductors
+TSM,2024-01-18,pre-market,1.45,1.37,5.8394,Semiconductors
+MU,2023-12-20,post-market,-0.95,-1.01,5.9406,Semiconductors
+ORCL,2023-12-11,post-market,1.34,1.33,0.7519,Software
+AVGO,2023-12-07,post-market,1.106,1.098,0.7286,Semiconductors
+CRM,2023-11-29,post-market,2.11,2.06,2.4272,Software
+NVDA,2023-11-21,post-market,0.402,0.336,19.6429,Semiconductors
+AMAT,2023-11-16,post-market,2.12,1.99,6.5327,Semiconductors
+CSCO,2023-11-15,post-market,1.11,1.03,7.767,Hardware & Networking
